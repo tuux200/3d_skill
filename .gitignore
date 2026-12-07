@@ -1,0 +1,22 @@
+# .gitignore
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# generated models / outputs
+output/
+*.glb
+*.stl
+*.obj
+*.ply
+*.step
+*.stp
+*.m3d
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
